@@ -12,4 +12,4 @@ numba==0.68.1
 scipy==1.17.1
 soundfile==0.13.1
 pillow==13.0.0
-filelock==4.2.12
+filelock==4.3.0
